@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BEACON CREDENTIALING | Professional Credentialing Services</title>
   <meta name="description" content="BEACON CREDENTIALING — professional credentialing support. Contact us for current service pricing and information." />
+  <link rel="icon" type="image/png" href="beacon_home_icon.png" />
+  <link rel="apple-touch-icon" href="beacon_home_icon.png" />
   <style>
     :root{
       --navy:#12324a;
@@ -37,8 +39,10 @@
       border-bottom:1px solid var(--line);
     }
     .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:inline-flex;align-items:center;text-decoration:none;color:var(--navy)}
-    .brand img{display:block;width:auto;height:58px;max-width:210px;object-fit:contain}
+    .brand-link{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+    .brand-icon{width:54px;height:54px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 3px 12px rgba(18,50,74,.08)}
+    .brand{font-weight:850;letter-spacing:.04em;color:var(--navy);font-size:1.08rem;white-space:nowrap}
+    .brand-link:focus-visible{outline:3px solid var(--teal);outline-offset:4px;border-radius:8px}
     nav{display:flex;gap:22px;align-items:center}
     nav a{text-decoration:none;font-size:.93rem;color:var(--muted);font-weight:650}
     nav a:hover{color:var(--blue)}
@@ -63,6 +67,10 @@
       background:white;border:1px solid var(--line);border-radius:26px;padding:34px;
       box-shadow:var(--shadow)
     }
+    .hero-art{margin:54px auto 0;max-width:1120px;border:1px solid var(--line);
+      border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#eef6fa}
+    .hero-art img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+    @media(max-width:800px){.hero-art{margin-top:32px;border-radius:16px}.hero-art img{aspect-ratio:16/10}}
     .hero-card .icon{
       width:54px;height:54px;border-radius:15px;background:var(--mint);
       display:grid;place-items:center;color:var(--teal);font-size:1.5rem;font-weight:900
@@ -113,17 +121,19 @@
     .small{font-size:.88rem}
     @media(max-width:800px){
       nav{display:none}
-      .brand img{height:52px;max-width:190px}
       .hero-grid,.grid-3{grid-template-columns:1fr}
       .hero{padding:65px 0}
       section{padding:60px 0}
     }
   </style>
 </head>
-<body>
+<body id="top">
 <header>
   <div class="container nav">
-    <a class="brand" href="#home" aria-label="BEACON CREDENTIALING home"><img src="52340.jpg" alt="BEACON CREDENTIALING logo" /></a>
+    <a class="brand-link" href="#top" aria-label="BEACON CREDENTIALING home" title="Home">
+      <img class="brand-icon" src="beacon_home_icon.png" alt="BEACON CREDENTIALING lighthouse logo" />
+      <span class="brand">BEACON CREDENTIALING</span>
+    </a>
     <nav>
       <a href="#services">Services</a>
       <a href="#pricing">Pricing</a>
@@ -136,7 +146,7 @@
 </header>
 
 <main>
-  <section class="hero" id="home">
+  <section class="hero">
     <div class="container hero-grid">
       <div>
         <div class="eyebrow">BEACON CREDENTIALING</div>
@@ -160,6 +170,9 @@
         <a class="btn btn-primary" href="mailto:sjaftha@beaconcredentialing.com?subject=Request%20for%20Service%20Price%20List">Request Price List</a>
       </div>
     </div>
+    <figure class="container hero-art">
+      <img src="beacon_credentialing_hero.webp" alt="Professional credentialing workspace with documents, a verification checklist and a beacon-inspired checkmark illustration" loading="eager" />
+    </figure>
   </section>
 
   <section id="services">
